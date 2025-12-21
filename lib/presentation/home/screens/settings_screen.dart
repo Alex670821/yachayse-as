@@ -109,7 +109,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Padding(
                     padding: EdgeInsets.only(top: _scaled(context, 28, 16, 10)),
                     child: Text(
-                      "DPMTQLSM-IA",
+                      "PROMOQUI",
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         fontSize: _scaled(context, 44, 32, 22),
@@ -156,21 +156,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             _navigateToServoTest,
                             _scaled(context, 18, 16, 13)),
                       ],
-                    ),
-                  ),
-                  Padding(
-                    padding: EdgeInsets.only(
-                        bottom: _scaled(context, 24, 16, 8),
-                        top: _scaled(context, 18, 12, 8)),
-                    child: Center(
-                      child: SvgPicture.asset(
-                        'assets/images/logo_ucacue.svg',
-                        height: _scaled(context, 40, 30, 18),
-                        colorFilter: const ColorFilter.mode(
-                          foregroundColor,
-                          BlendMode.srcIn,
-                        ),
-                      ),
                     ),
                   ),
                 ],
@@ -311,14 +296,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ),
               ),
               SizedBox(height: 12),
-              Center(
-                child: SvgPicture.asset(
-                  'assets/images/logo_ucacue.svg',
-                  height: fontSize + 14,
-                  colorFilter:
-                      const ColorFilter.mode(foregroundColor, BlendMode.srcIn),
-                ),
-              ),
             ],
           ),
           actions: [

@@ -63,7 +63,7 @@ class MainConnectedScreen extends StatelessWidget {
                         colors: [primaryCharcoal, accentSage, accentLavender],
                       ).createShader(rect),
                       child: Text(
-                        "DPMTQLSM-IA",
+                        "PROMOQUI",
                         maxLines: 1,
                         style: TextStyle(
                           fontFamily: 'GeistSans',

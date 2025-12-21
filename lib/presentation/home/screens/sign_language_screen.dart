@@ -579,7 +579,7 @@ class _SignLanguageScreenState extends State<SignLanguageScreen> {
             centerTitle: true,
             automaticallyImplyLeading: false,
             title: Text(
-              "DPMTQLSM-IA",
+              "PROMOQUI",
               style: TextStyle(
                 fontSize: s(23),
                 fontWeight: FontWeight.w900,
@@ -653,6 +653,7 @@ class _SignLanguageScreenState extends State<SignLanguageScreen> {
                                     ),
                                     style: ElevatedButton.styleFrom(
                                       backgroundColor: foregroundColor,
+                                      foregroundColor: Colors.white,
                                       shape: RoundedRectangleBorder(
                                           borderRadius:
                                               BorderRadius.circular(12)),
@@ -724,6 +725,7 @@ class _SignLanguageScreenState extends State<SignLanguageScreen> {
                                       ),
                                       style: ElevatedButton.styleFrom(
                                         backgroundColor: foregroundColor,
+                                        foregroundColor: Colors.white,
                                         shape: RoundedRectangleBorder(
                                             borderRadius:
                                                 BorderRadius.circular(12)),
@@ -748,21 +750,6 @@ class _SignLanguageScreenState extends State<SignLanguageScreen> {
                               _buildResultCard(context),
                               // Logo UCACUE en la parte inferior (centrado)
                               SizedBox(height: s(30)),
-                              Padding(
-                                padding: EdgeInsets.only(
-                                    bottom: _scaled(context, 24, 16, 8),
-                                    top: _scaled(context, 18, 12, 8)),
-                                child: Center(
-                                  child: SvgPicture.asset(
-                                    'assets/images/logo_ucacue.svg',
-                                    height: _scaled(context, 32, 26, 16),
-                                    colorFilter: const ColorFilter.mode(
-                                      foregroundColor,
-                                      BlendMode.srcIn,
-                                    ),
-                                  ),
-                                ),
-                              ),
                             ],
                           ),
                         ),

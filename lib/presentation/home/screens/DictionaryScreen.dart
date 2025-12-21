@@ -288,22 +288,6 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                     ),
                   ),
                 ),
-                // Logo UCACUE en la parte inferior (centrado)
-                Padding(
-                  padding: EdgeInsets.only(
-                      bottom: _scaled(context, 24, 16, 8),
-                      top: _scaled(context, 18, 12, 8)),
-                  child: Center(
-                    child: SvgPicture.asset(
-                      'assets/images/logo_ucacue.svg',
-                      height: _scaled(context, 32, 26, 16),
-                      colorFilter: const ColorFilter.mode(
-                        foregroundColor,
-                        BlendMode.srcIn,
-                      ),
-                    ),
-                  ),
-                ),
               ],
             ),
           ),
